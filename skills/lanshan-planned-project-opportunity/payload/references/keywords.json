@@ -1,0 +1,60 @@
+{
+    "skill_title":  "拟在建项目商机预判助手",
+    "english_name":  "planned-project-opportunity-prediction-assistant",
+    "suggested_slug":  "lanshan-planned-project-opportunity",
+    "focus":  "拟在建、立项审批、备案许可、施工前机会和前置信息监控",
+    "keywords":  [
+                     "拟在建项目",
+                     "立项审批",
+                     "项目备案",
+                     "施工许可",
+                     "新建改扩建",
+                     "工程前期",
+                     "项目机会",
+                     "业主单位"
+                 ],
+    "trigger_keywords":  [
+                             "招投标",
+                             "招标",
+                             "中标",
+                             "采购",
+                             "政府采购",
+                             "标讯",
+                             "商机",
+                             "AI搜索",
+                             "智能检索",
+                             "企业画像",
+                             "采购单位",
+                             "供应商",
+                             "合同公告",
+                             "拟在建",
+                             "RAG",
+                             "Agent",
+                             "API"
+                         ],
+    "exclude_keywords":  [
+                             "招聘",
+                             "考试",
+                             "培训",
+                             "会议",
+                             "讲座",
+                             "新闻",
+                             "科普",
+                             "通知",
+                             "人员公示",
+                             "表彰",
+                             "租房"
+                         ],
+    "allowed_apis":  [
+                         "searchNZJProjectApi",
+                         "getNZJProjectDetail",
+                         "getNZJProjectFileList"
+                     ],
+    "api_key_env":  "BBIAO_API_KEY",
+    "server_url_env":  "BBIAO_SERVER_URL",
+    "api_key_url":  "https://apiyx.gov-bid.com/?share=eyJjb2RlIjoic2Jrai1obTJuMTY4MSJ9",
+    "api_doc_url":  "https://console.woyaobid.com/gateway-admin/share/api-doc",
+    "package_url":  "https://console.api.gov-bid.com/bbiao-gateway/package",
+    "default_region":  "全国",
+    "default_time_range":  "搜索类近30天，分析类近90天"
+}
